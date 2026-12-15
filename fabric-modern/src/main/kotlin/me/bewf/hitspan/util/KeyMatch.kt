@@ -43,7 +43,9 @@ object KeyMatch {
     }
 
     private fun KeyMapping.matchesKeyCode(keyCode: Int): Boolean {
-        //? if >= 1.21.10 {
+        //? if >= 26.4 {
+        /*return matches(KeyEvent(keyCode, 0, 0, false))
+        *///?} else if >= 1.21.10 {
         return matches(KeyEvent(keyCode, 0, 0))
         //?} else {
         /*return matches(keyCode, 0)
