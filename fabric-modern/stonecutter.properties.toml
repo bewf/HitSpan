@@ -1,12 +1,12 @@
 mod.id = "hitspan"
 mod.name = "HitSpan"
 mod.group = "me.bewf"
-mod.version = "1.4.2"
+mod.version = "1.4.3"
 
 deps.fabric_loader = "0.19.5"
 deps.devauth = "1.2.2"
 
-loomx.loom_version = "1.17-SNAPSHOT"
+loomx.loom_version = "1.19-SNAPSHOT"
 
 publish.modrinth = "dDmpgD3L"
 

@@ -18,7 +18,11 @@ public final class Chat {
         Minecraft mc = Minecraft.getInstance();
         if (mc == null || mc.player == null) return;
 
+        //? if >=1.21.4 <26.1 {
+        /*mc.gui.getChat().addMessage(Component.literal(legacyText));
+        *///?} else {
         mc.player.sendSystemMessage(Component.literal(legacyText));
+        //?}
     }
 
     public static String minecraftVersion() {
